@@ -1,0 +1,5 @@
+{
+  "name": "Snowflake Dodger",
+  "description": "A fun game where a cute cat dodges falling snowflakes. The game gets harder over time as snowflakes increase in speed and quantity.",
+  "requestFramePermissions": []
+}
